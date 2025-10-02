@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CliqChat - RealTime Node Socket.io Chatting App</title>
+  <script defer src="http://localhost:3000/socket.io/socket.io.js"></script>
+  <script defer src="Js/client.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="chatbc">
+    <!-- Navbar -->
+    <nav class="nv">
+      <img class="logo" src="./imgg/chatAppLogo.png" alt="App Logo">
+      <h1>CliqChat</h1>
+    </nav>
+    <hr>
+
+    <!-- Messages container -->
+    <div class="container" id="chat-container">
+      <div class="message right">Aditya: Hi</div>
+      <div class="message left">Arun: Hello</div>
+    </div>
+
+    <!-- Input + send button -->
+    <form id="send-container">
+      <input type="text" id="messageInp" placeholder="Type a message">
+      <button class="btn" type="submit"></button>
+    </form>
+  </div>
+</body>
+
+</html>

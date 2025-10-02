@@ -1,0 +1,106 @@
+/* Make body and html full height */
+html, body {
+    
+    height: 100%;
+    width:100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Chat app container */
+.chatbc {
+    display: flex;
+    flex-direction: column;
+    height: 100vh; /* fills full viewport */
+    background: rgb(211, 211, 255);
+}
+
+/* Navbar */
+.nv {
+    display: flex;
+    align-items: center;
+    padding: 0 1rem;
+    height: 60px;
+}
+
+.logo {
+    max-height: 70px;
+    margin-right: 10px;
+}
+
+.nv h1 {
+    font-size: 1.5rem;
+}
+
+/* Messages container */
+.container {
+    flex: 1; 
+    padding: 1rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Individual messages */
+.message {
+    max-width: 70%;
+    padding: 8px 12px;
+    border-radius: 8px;
+    word-wrap: break-word;
+    font-size: 0.95rem;
+}
+
+.left {
+    align-self: flex-start;
+    background: #ffffff;
+    border-radius: 0px 10px 10px 10px;
+
+}
+
+.right {
+    align-self: flex-end;
+    background: #bd88ef;
+    color: white;
+    border-radius: 10px 0px 10px 10px;
+
+}
+
+#send-container {
+    display: flex;
+    padding: 0.5rem;
+    border-top: 1px solid #aaa;
+    gap: 0.5rem;
+    background: rgb(211, 211, 255);
+}
+
+
+#messageInp {
+    flex: 1;
+    border-radius: 10px;
+    border: 2px solid black;
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+
+
+.btn {
+    margin:3px;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 0%;
+    cursor: pointer;
+    background: url('../imgg/sending.png') no-repeat center center;
+    background-size: 40px;
+
+}
+
+
+hr {
+    border: none;          
+    height: 1px;           
+    background-color: rgb(108, 3, 255); 
+    margin: 20px 0;       
+}
